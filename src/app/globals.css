@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  /* Values sampled from the Exclusive storefront design system in Figma. */
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary: #db4444;
+  --primary-foreground: #fafafa;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #000000;
+  --muted: #f5f5f5;
+  --muted-foreground: #7d8184;
+  --accent: #f5f5f5;
+  --accent-foreground: #000000;
+  --destructive: #db4444;
+  --destructive-foreground: #fafafa;
+  --border: rgb(0 0 0 / 15%);
+  --input: #f5f5f5;
+  --ring: #db4444;
+  --brand: #db4444;
+  --ink: #000000;
+  --subtle-ink: #7d8184;
+  --surface-soft: #f5f5f5;
+  --surface-dark: #000000;
+  --surface-inverse: #fafafa;
+  --success: #00ff66;
+  --auth-background: #cbe4e8;
+  --font-poppins: "Poppins", Arial, sans-serif;
+  --font-inter: "Inter", Arial, sans-serif;
+  --radius: 0.25rem;
+  --storefront-width: 73.125rem;
+}
+
+@theme inline {
+  --spacing: 0.25rem;
+  --container-storefront: var(--storefront-width);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand: var(--brand);
+  --color-ink: var(--ink);
+  --color-subtle-ink: var(--subtle-ink);
+  --color-surface-soft: var(--surface-soft);
+  --color-surface-dark: var(--surface-dark);
+  --color-surface-inverse: var(--surface-inverse);
+  --color-success: var(--success);
+  --color-auth-background: var(--auth-background);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 4px);
+  --radius-xl: calc(var(--radius) + 8px);
+  --font-sans: var(--font-poppins);
+  --font-display: var(--font-inter);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  min-height: 100%;
+  background: var(--background);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-poppins);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
