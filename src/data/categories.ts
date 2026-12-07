@@ -31,6 +31,8 @@ export const productCategoryFilters = [
 ] as const;
 
 const aliases: Record<string, string[]> = {
+  // The UI offers department filters while products use broader catalog categories.
+  // Map each department to the product categories that should appear for it.
   Phones: ["Electronics"],
   Computers: ["Electronics"],
   SmartWatch: ["Electronics"],

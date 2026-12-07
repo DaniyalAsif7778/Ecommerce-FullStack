@@ -74,6 +74,7 @@ export function ProductCard({ product, className }: ProductCardProps) {
           >
             <Link href={`/product/${product.id}`}>
               <span className="relative block size-[34px]">
+                {/* Figma supplies the round quick-view button and eye as separate assets. */}
                 <Image
                   src={figmaAssets.bestEye}
                   alt=""

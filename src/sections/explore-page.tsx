@@ -23,6 +23,7 @@ export function ExplorePage({
   const [query, setQuery] = useState(initialQuery);
   const [category, setCategory] = useState(initialCategory || "All Products");
   const visibleProducts = useMemo(() => {
+    // Apply text and department filters together, case-insensitively by name.
     const normalized = query.trim().toLowerCase();
     return products.filter((product) => {
       const matchesQuery =

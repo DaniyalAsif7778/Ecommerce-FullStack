@@ -6,8 +6,10 @@ import { storefrontSeed } from "@/data/storefront-seed";
 import type { StorefrontState } from "@/types/storefront";
 
 export const useStorefront = create<StorefrontState>()((set) => ({
+  // Copy the seed collections so state updates never mutate the shared demo data.
   cart: { ...storefrontSeed.cart },
   wishlist: [...storefrontSeed.wishlist],
+  // The header badge counts distinct product lines, not total item quantities.
   cartCount: Object.keys(storefrontSeed.cart).length,
   addToCart: (productId, quantity = 1) =>
     set((state) => {
@@ -40,6 +42,7 @@ export const useStorefront = create<StorefrontState>()((set) => ({
   moveWishlistToCart: () =>
     set((state) => {
       const cart = { ...state.cart };
+      // Add saved products to any existing cart quantities, then empty the wishlist.
       for (const productId of state.wishlist) {
         cart[productId] = (cart[productId] ?? 0) + 1;
       }
